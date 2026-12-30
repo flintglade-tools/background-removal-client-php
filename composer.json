@@ -1,0 +1,36 @@
+{
+    "name": "flintglade/background-removal-client",
+    "description": "Keeps code written for mtownsend/remove-bg working after December 1, 2026. Same classes, your choice of service: API4AI, Cutmatte, Photoroom, ShortPixel or rembg on your own machine.",
+    "keywords": ["remove.bg", "remove-bg", "background removal", "transparent", "image", "rembg", "laravel"],
+    "homepage": "https://flintglade.com/background-removal/",
+    "license": "MIT",
+    "authors": [
+        { "name": "Mark Townsend", "role": "Author of mtownsend/remove-bg" },
+        { "name": "Flintglade", "homepage": "https://flintglade.com" }
+    ],
+    "support": {
+        "issues": "https://github.com/flintglade-tools/background-removal-client-php/issues"
+    },
+    "require": {
+        "php": "^7.2.5 || ^8.0",
+        "guzzlehttp/guzzle": "^7"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^8.5 || ^9.6 || ^10.5 || ^11.5 || ^12"
+    },
+    "replace": {
+        "mtownsend/remove-bg": "*"
+    },
+    "autoload": {
+        "psr-4": { "Mtownsend\\RemoveBg\\": "src" },
+        "files": ["src/helpers.php"]
+    },
+    "scripts": {
+        "test": "phpunit tests"
+    },
+    "extra": {
+        "laravel": {
+            "providers": ["Mtownsend\\RemoveBg\\Providers\\RemoveBgServiceProvider"]
+        }
+    }
+}
