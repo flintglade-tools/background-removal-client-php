@@ -63,7 +63,7 @@ If you ask a service for something it can't do, the call throws and says which o
 ## Use your own machine
 
 ```sh
-pip install "rembg[cpu,cli]"
+pip install "rembg[cpu,cli]"   # Python 3.12 or later
 rembg s --host 127.0.0.1 --port 7000 --no-ui
 ```
 
