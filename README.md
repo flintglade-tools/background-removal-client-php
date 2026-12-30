@@ -1,6 +1,6 @@
 # Background removal client for PHP
 
-Keeps code written for [`mtownsend/remove-bg`](https://github.com/mtownsend5512/remove-bg) working. Since December 1, 2026, remove.bg answers its self-service keys with `API Key invalid - auth_failed`. This package has the same classes and methods, and sends your pictures to the service you choose.
+Keeps code written for [`mtownsend/remove-bg`](https://github.com/mtownsend5512/remove-bg) working. remove.bg closed its self-service API on December 1, 2026. Its address still answers, with `API Key invalid - auth_failed` for a key it doesn't accept. This package has the same classes and methods, and sends your pictures to the service you choose.
 
 It needs PHP 7.2.5 or later, and has the same Laravel support as before.
 
